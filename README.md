@@ -1,9 +1,13 @@
 # FotoPDF untuk Windows
 
-FotoPDF menggabungkan foto menjadi PDF dan mengekspor halaman PDF ke PNG atau JPG. Aplikasi berjalan secara offline di Windows 10 dan 11.
+FotoPDF menggabungkan foto menjadi PDF dan mengekspor halaman PDF ke PNG atau JPG. Aplikasi berjalan secara offline.
 
-## Unduhan
+## Unduhan untuk Windows 10/11 x64
 
-Buka [rilis terbaru](https://github.com/alvinlutfi/fotopdf-releases/releases/latest). Untuk FotoPDF v1.1.0, unduh ZIP Windows x64 di bagian **Assets**, ekstrak seluruh isinya, lalu jalankan `FotoPDF.exe`. Folder `codec` yang disertakan diperlukan untuk mengonversi WebP dan HEIC/HEIF. Dekoder berjalan secara lokal tanpa mengunduh codec Windows.
+1. Buka [rilis terbaru](https://github.com/alvinlutfi/fotopdf-releases/releases/latest).
+2. Di bagian **Assets**, unduh file **.exe**.
+3. Klik dua kali file yang diunduh untuk membuka FotoPDF.
 
-Repositori ini hanya berisi informasi unduhan. Kode sumber aplikasi disimpan di repositori privat.
+Mulai v1.2.0, satu EXE sudah mencakup dekoder WebP dan HEIC/HEIF. Tidak perlu mengekstrak ZIP, memasang codec tambahan, atau menyalin folder. Versi ZIP sebelumnya tetap tersedia di riwayat rilis.
+
+Repositori ini berisi informasi unduhan. Kode sumber aplikasi disimpan di repositori privat.
