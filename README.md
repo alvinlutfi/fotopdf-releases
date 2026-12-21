@@ -4,9 +4,6 @@ FotoPDF menggabungkan foto menjadi PDF dan mengekspor halaman PDF ke PNG atau JP
 
 ## Unduhan
 
-Buka [rilis terbaru](https://github.com/alvinlutfi/fotopdf-releases/releases/latest). Di bagian **Assets**, pilih:
+Buka [rilis terbaru](https://github.com/alvinlutfi/fotopdf-releases/releases/latest). Untuk FotoPDF v1.1.0, unduh ZIP Windows x64 di bagian **Assets**, ekstrak seluruh isinya, lalu jalankan `FotoPDF.exe`. Folder `codec` yang disertakan diperlukan untuk mengonversi WebP dan HEIC/HEIF. Dekoder berjalan secara lokal tanpa mengunduh codec Windows.
 
-- `FotoPDF.exe` untuk langsung menjalankan aplikasi.
-- Paket `Windows.zip` untuk mendapatkan aplikasi beserta panduannya.
-
-Isi repositori ini adalah informasi unduhan. Kode sumber aplikasi disimpan di repositori privat.
+Repositori ini hanya berisi informasi unduhan. Kode sumber aplikasi disimpan di repositori privat.
